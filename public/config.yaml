@@ -1,0 +1,32 @@
+universe:
+  width: 3000
+  height: 3000
+  foodAmount: 300
+  foodRespawnTime: 2 # seconds, approximate? Or just instant respawn elsewhere
+  
+game:
+  startingRank: 1
+  pileDecayTime: 10
+
+creatures:
+  spark:
+    rank: 1
+    pointsToMultiply: 2
+    swarmNumberToEvolve: 10
+    baseSpeed: 3 # Adjusted for canvas pixels? "10 units" might be fast or slow. Let's stick to reqs and scale in renderer.
+    abilityCooldown: 5
+    startCount: 1 # For play mode
+  
+  worm:
+    rank: 2
+    pointsToMultiply: 3
+    swarmNumberToEvolve: 5
+    baseSpeed: 2.5 # Relative to spark (10 vs 7 -> 3 vs 2.1)
+    abilityCooldown: 10
+  
+  dart:
+    rank: 3
+    pointsToMultiply: 2
+    swarmNumberToEvolve: 10
+    baseSpeed: 1.8 # Relative to spark (10 vs 5 -> 3 vs 1.5)
+    abilityCooldown: 10

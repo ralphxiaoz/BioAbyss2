@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BioAbyss</title>
+  </head>
+  <body>
+    <!-- Menu -->
+    <div id="menu">
+      <h1 class="title">BIO·ABYSS</h1>
+      <div class="menu-options">
+        <button id="btn-play">PLAY MODE</button>
+        <button id="btn-observe">OBSERVE MODE</button>
+      </div>
+      <p class="instruction">Grow your swarm. Evolve. Survive.</p>
+    </div>
+
+    <!-- HUD (Hidden initially) -->
+    <div id="hud" style="display: none;">
+      <div class="hud-top">
+        <div class="score-container">
+           <span>Swarm: </span><span id="swarm-count">1</span>
+        </div>
+      </div>
+      <!-- Cooldown ring is rendered on canvas -->
+    </div>
+
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

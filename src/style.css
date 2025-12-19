@@ -1,0 +1,82 @@
+:root {
+  font-family: 'Courier New', Courier, monospace;
+  /* Surreal terminal feel */
+  background-color: #050510;
+  color: #fff;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+#menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(5, 5, 16, 0.9);
+  z-index: 100;
+  transition: opacity 0.5s;
+}
+
+.title {
+  font-size: 4rem;
+  letter-spacing: 0.5rem;
+  text-shadow: 0 0 20px #00ffff;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+button {
+  background: transparent;
+  border: 1px solid #00ffff;
+  color: #00ffff;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  margin: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-family: inherit;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+button:hover {
+  background: #00ffff;
+  color: #000;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+.instruction {
+  color: #ffffff88;
+  margin-top: 2rem;
+}
+
+#hud {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  pointer-events: none;
+  font-size: 1.2rem;
+  z-index: 50;
+  text-shadow: 0 0 5px black;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+canvas {
+  display: block;
+}
